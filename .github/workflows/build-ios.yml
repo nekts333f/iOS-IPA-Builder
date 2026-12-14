@@ -29,10 +29,10 @@ on:
       xcode_runner:
         description: "Xcode runner"
         required: true
-        default: "macos-latest"
+        default: "macos-15-intel"
         type: choice
         options:
-          - macos-latest
+          - macos-15-intel
           - xcode-27
       build_mode:
         description: "Build output"
